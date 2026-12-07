@@ -106,4 +106,4 @@ This project uses a historical public dataset for demonstration. Production depl
 
 ## Author
 
-Vinay Kumar Reddy Kadapana# Customer_churn_2
+Hemanth Kumar Reddy# Customer_churn_2
