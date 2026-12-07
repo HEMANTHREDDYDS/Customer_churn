@@ -16,7 +16,7 @@ An end-to-end machine learning project designed to predict telecommunications cu
 - Databricks Free Edition
 - Unity Catalog
 - PySpark
-- Delta Lake
+- Delta Format 
 - Python
 - Pandas and NumPy
 - Scikit-learn
